@@ -1,0 +1,14 @@
+C:\Users\Danilo\source\repos\Projeto2703\Projeto2703\bin\Debug\net8.0\Projeto2703.exe
+C:\Users\Danilo\source\repos\Projeto2703\Projeto2703\bin\Debug\net8.0\Projeto2703.deps.json
+C:\Users\Danilo\source\repos\Projeto2703\Projeto2703\bin\Debug\net8.0\Projeto2703.runtimeconfig.json
+C:\Users\Danilo\source\repos\Projeto2703\Projeto2703\bin\Debug\net8.0\Projeto2703.dll
+C:\Users\Danilo\source\repos\Projeto2703\Projeto2703\bin\Debug\net8.0\Projeto2703.pdb
+C:\Users\Danilo\source\repos\Projeto2703\Projeto2703\obj\Debug\net8.0\Projeto2703.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Danilo\source\repos\Projeto2703\Projeto2703\obj\Debug\net8.0\Projeto2703.AssemblyInfoInputs.cache
+C:\Users\Danilo\source\repos\Projeto2703\Projeto2703\obj\Debug\net8.0\Projeto2703.AssemblyInfo.cs
+C:\Users\Danilo\source\repos\Projeto2703\Projeto2703\obj\Debug\net8.0\Projeto2703.csproj.CoreCompileInputs.cache
+C:\Users\Danilo\source\repos\Projeto2703\Projeto2703\obj\Debug\net8.0\Projeto2703.dll
+C:\Users\Danilo\source\repos\Projeto2703\Projeto2703\obj\Debug\net8.0\refint\Projeto2703.dll
+C:\Users\Danilo\source\repos\Projeto2703\Projeto2703\obj\Debug\net8.0\Projeto2703.pdb
+C:\Users\Danilo\source\repos\Projeto2703\Projeto2703\obj\Debug\net8.0\Projeto2703.genruntimeconfig.cache
+C:\Users\Danilo\source\repos\Projeto2703\Projeto2703\obj\Debug\net8.0\ref\Projeto2703.dll
